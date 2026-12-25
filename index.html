@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Colapsus beta</title><link rel="icon" href="icon.svg">
+<style>
+:root{color-scheme:dark;--bone:#d9c9a8;--pale:#f4ead2;--dim:#a39477;--gilt:#c9974e}
+*{box-sizing:border-box}
+body{margin:0;background:#0a0908;color:var(--bone);font:1.15rem/1.6 "EB Garamond",Garamond,Georgia,serif}
+img{display:block;width:100%;height:auto;max-height:70vh;object-fit:cover;object-position:50% 100%}
+main{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1,h2{color:var(--pale);font-weight:400;line-height:1.2;margin:0 0 .6rem}
+h1{font-size:2.4rem}h2{font-size:1.5rem;margin-top:2.6rem}
+p{margin:0 0 1rem}
+.get{display:flex;flex-wrap:wrap;gap:1rem;margin:1.8rem 0 .8rem}
+.get a{flex:1 1 15rem;padding:.9rem 1.2rem;border:1px solid #6b5432;color:var(--pale);text-decoration:none}
+.get a:hover,.get a:focus-visible{border-color:var(--gilt);background:#1c1610;outline:none}
+.get b{display:block;font-weight:400;font-size:1.35rem}.get span,.note{color:var(--dim)}
+.get .yours{border-color:var(--gilt);background:#1c1610}
+ol{padding-left:1.3rem;margin:0 0 1rem}li{margin:.35rem 0}
+</style>
+</head>
+<body>
+<img src="title.jpg" width="1600" height="770" alt="The Colapsus title screen, with ten bosses standing under a broken ring">
+<main>
+<h1>Colapsus beta</h1>
+<p>Download it once. After that the game finds new versions by itself.</p>
+<div class="get">
+<a data-os="Win" href="https://github.com/sanjayrohith/colapsus-beta/releases/latest/download/Colapsus-Beta-Windows.exe"><b>Windows</b><span>Windows 10 or 11, about 250 MB</span></a>
+<a data-os="Mac" href="https://github.com/sanjayrohith/colapsus-beta/releases/latest/download/Colapsus-Beta-Mac.dmg"><b>Mac</b><span>macOS 13 or newer, about 370 MB</span></a>
+</div>
+<h2>Opening it on Windows</h2>
+<p>Windows warns about games from people it does not know. Choose <b>More info</b>, then <b>Run anyway</b>.</p>
+<h2>Opening it on a Mac</h2>
+<ol><li>Drag the game into Applications and open it once. Close the warning.</li><li>Open System Settings, then Privacy &amp; Security.</li><li>Scroll down, choose <b>Open Anyway</b>, and open the game again.</li></ol>
+<h2>If something goes wrong</h2>
+<p>Choose <b>Save beta report</b> in the game’s menu, and send that file to whoever gave you this link.</p>
+</main>
+<script>
+const os=/Mac/.test(navigator.userAgent)?'Mac':/Win/.test(navigator.userAgent)?'Win':'';document.querySelector('[data-os="'+os+'"]')?.classList.add('yours')
+</script>
+</body>
+</html>
