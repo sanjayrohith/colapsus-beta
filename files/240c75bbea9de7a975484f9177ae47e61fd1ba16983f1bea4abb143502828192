@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#0a0908">
+<meta name="application-name" content="Colapsus">
+<meta name="author" content="puldoser">
+<meta name="description" content="Colapsus is a single-player, open-world science fiction adventure by puldoser. Explore the islands beneath the shattered Meridian.">
+<meta property="og:title" content="Colapsus">
+<meta property="og:type" content="website">
+<title>Colapsus</title>
+<link rel="icon" type="image/svg+xml" href="./assets/favicon-pX6P1bep.svg">
+  <script type="module" crossorigin src="./assets/index-iOedU7XS.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/style-ZgFIohvf.css">
+</head>
+<body>
+<main id="app">
+<canvas id="scene" tabindex="-1" aria-label="Colapsus game world"></canvas>
+<canvas id="instruments" aria-hidden="true"></canvas>
+<div id="hud"></div>
+<div id="cinematic"></div>
+<div id="ui"></div>
+<div id="transition"></div>
+<div id="messages" aria-live="polite"></div>
+</main>
+</body></html>
