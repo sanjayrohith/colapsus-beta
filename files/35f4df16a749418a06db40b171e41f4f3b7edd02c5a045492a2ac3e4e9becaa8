@@ -1,0 +1,40 @@
+# Credits
+
+**Colapsus** was created by puldoser, with original 3D models, an original score and custom WebGL shaders.
+
+## Libraries
+
+| Library | License |
+| --- | --- |
+| [Three.js](https://threejs.org) | [MIT](licenses/three.txt) |
+| [simplex-noise](https://github.com/jwagner/simplex-noise.js) | [MIT](licenses/simplex-noise.txt) |
+
+## Typefaces
+
+| Typeface | License |
+| --- | --- |
+| IM Fell Double Pica, digitised by Igino Marini | [SIL Open Font License 1.1](licenses/im-fell-double-pica.txt) |
+| [EB Garamond](https://github.com/octaviopardo/EBGaramond12) | [SIL Open Font License 1.1](licenses/eb-garamond.txt) |
+
+The trailer also uses [Space Grotesk](licenses/space-grotesk.txt), [Barlow Condensed](licenses/barlow-condensed.txt) and [IBM Plex Mono](licenses/ibm-plex-mono.txt), under the same license.
+
+## Music
+
+Every theme was written for this game and is rendered by `tools/score`, see [docs/score.md](docs/score.md). The choir, glass, music box and whale are synthesized. The orchestra is played from [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) by Versilian Studios (Sam Gossner) and Ivy Audio (Simon Dalzell), dedicated to the public domain under [CC0](licenses/vsco-2-ce.txt).
+
+## Textures and skies
+
+Derived from public domain [Poly Haven](https://polyhaven.com) assets:
+
+| In the game | Poly Haven asset |
+| --- | --- |
+| `basalt` | `rock_face_03` |
+| `heath` | `rocky_terrain_02` |
+| `strand` | `coast_sand_01` |
+| `trail` | `grass_path_2` |
+| `sky` | `kloppenheim_06_puresky` |
+| `clouds` | `kloppenheim_07_puresky` |
+
+## Menu paintings
+
+Lit and painted from the game's own sculpts by `tools/menu`.
